@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tycu - Support</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #FFF8F0 0%, #F0F4F8 100%);
+      color: #2C3E50;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    .logo-section {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .logo-section h1 {
+      font-size: 42px;
+      font-weight: 700;
+      color: #2C3E50;
+      margin-bottom: 8px;
+    }
+    .logo-section p {
+      font-size: 18px;
+      color: #7F8C8D;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .card h2 {
+      font-size: 22px;
+      margin-bottom: 16px;
+      color: #2C3E50;
+    }
+    .card p, .card li {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555;
+    }
+    .card ul {
+      list-style: none;
+      padding: 0;
+    }
+    .card ul li {
+      padding: 8px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .card ul li:last-child {
+      border-bottom: none;
+    }
+    .contact-link {
+      display: inline-block;
+      background: #E8F4F8;
+      color: #2980B9;
+      padding: 12px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      margin-top: 12px;
+      transition: background 0.2s;
+    }
+    .contact-link:hover {
+      background: #D4ECF4;
+    }
+    .faq-item {
+      margin-bottom: 20px;
+    }
+    .faq-item h3 {
+      font-size: 17px;
+      color: #2C3E50;
+      margin-bottom: 6px;
+    }
+    .faq-item p {
+      font-size: 15px;
+      color: #666;
+    }
+    .lang-switch {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .lang-switch a {
+      color: #2980B9;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #AAA;
+      font-size: 13px;
+    }
+
+    /* English version */
+    .en { display: none; }
+    .en[dir="ltr"] { direction: ltr; text-align: left; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="lang-switch">
+      <a href="#" onclick="toggleLang()">English / עברית</a>
+    </div>
+
+    <!-- Hebrew Version -->
+    <div class="he-content">
+      <div class="logo-section">
+        <h1>tycu</h1>
+        <p>A Moment to Love</p>
+      </div>
+
+      <div class="card">
+        <h2>אודות האפליקציה</h2>
+        <p>tycu היא אפליקציה לניהול משימות משפחתיות. האפליקציה מאפשרת להורים וילדים לנהל משימות יומיות, לעקוב אחרי התקדמות ולחגוג הצלחות יחד כמשפחה.</p>
+      </div>
+
+      <div class="card">
+        <h2>יצירת קשר ותמיכה</h2>
+        <p>נתקלתם בבעיה? יש לכם שאלה? נשמח לעזור!</p>
+        <br>
+        <a href="mailto:rolayt.dev@gmail.com" class="contact-link">📧 rolayt.dev@gmail.com</a>
+        <br><br>
+        <p>אנחנו משתדלים להשיב תוך 48 שעות.</p>
+      </div>
+
+      <div class="card">
+        <h2>שאלות נפוצות</h2>
+        <div class="faq-item">
+          <h3>איך יוצרים חשבון?</h3>
+          <p>פתחו את האפליקציה ובחרו "הרשמה". הכניסו שם, אימייל וסיסמה ותוכלו להתחיל מיד.</p>
+        </div>
+        <div class="faq-item">
+          <h3>איך מוסיפים בני משפחה?</h3>
+          <p>לאחר ההרשמה, תוכלו להזמין בני משפחה להצטרף למשק הבית שלכם באמצעות קוד הזמנה.</p>
+        </div>
+        <div class="faq-item">
+          <h3>האפליקציה לא נטענת, מה לעשות?</h3>
+          <p>נסו לסגור ולפתוח מחדש את האפליקציה. אם הבעיה נמשכת, שלחו לנו מייל ונטפל בזה.</p>
+        </div>
+        <div class="faq-item">
+          <h3>איך מוחקים חשבון?</h3>
+          <p>שלחו לנו מייל עם בקשה למחיקת חשבון ונטפל בזה תוך 48 שעות.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>מדיניות פרטיות</h2>
+        <p>אנחנו מחויבים לפרטיות שלכם. המידע שנאסף באפליקציה משמש אך ורק להפעלת השירות ולא נמכר או נשתף עם צדדים שלישיים. ניתן לבקש מחיקת כל המידע האישי בכל עת על ידי פנייה אלינו.</p>
+      </div>
+    </div>
+
+    <!-- English Version -->
+    <div class="en-content" style="display:none; direction:ltr; text-align:left;">
+      <div class="logo-section" style="text-align:center;">
+        <h1>tycu</h1>
+        <p>A Moment to Love</p>
+      </div>
+
+      <div class="card">
+        <h2>About the App</h2>
+        <p>tycu is a family task management app. It helps parents and children manage daily tasks, track progress, and celebrate achievements together as a family.</p>
+      </div>
+
+      <div class="card">
+        <h2>Contact & Support</h2>
+        <p>Having an issue? Have a question? We're happy to help!</p>
+        <br>
+        <a href="mailto:rolayt.dev@gmail.com" class="contact-link">📧 rolayt.dev@gmail.com</a>
+        <br><br>
+        <p>We aim to respond within 48 hours.</p>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>How do I create an account?</h3>
+          <p>Open the app and tap "Register". Enter your name, email, and password to get started.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I add family members?</h3>
+          <p>After registering, you can invite family members to join your household using an invitation code.</p>
+        </div>
+        <div class="faq-item">
+          <h3>The app won't load. What should I do?</h3>
+          <p>Try closing and reopening the app. If the issue persists, please contact us by email.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I delete my account?</h3>
+          <p>Send us an email requesting account deletion and we'll process it within 48 hours.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Privacy Policy</h2>
+        <p>We are committed to your privacy. Data collected in the app is used solely to operate the service and is never sold or shared with third parties. You may request deletion of all personal data at any time by contacting us.</p>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 tycu. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function toggleLang() {
+      const he = document.querySelector('.he-content');
+      const en = document.querySelector('.en-content');
+      if (he.style.display === 'none') {
+        he.style.display = 'block';
+        en.style.display = 'none';
+      } else {
+        he.style.display = 'none';
+        en.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>
